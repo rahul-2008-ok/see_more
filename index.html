@@ -1,0 +1,229 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ronok Hasan Raj | Personal Website</title>  <!-- Google Font -->  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color:#ffffff;
+      line-height:1.7;
+    }
+
+    /* ===== HEADER ===== */
+    header{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:40px;
+    }
+
+    header h1{
+      font-size:3.5rem;
+      font-weight:700;
+    }
+
+    header h1 span{
+      color:#00ffd5;
+    }
+
+    header p{
+      font-size:1.3rem;
+      margin:20px 0;
+      opacity:0.9;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#00ffd5;
+      color:#000;
+      text-decoration:none;
+      border-radius:40px;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ffffff;
+      transform:translateY(-3px);
+    }
+
+    /* ===== SECTIONS ===== */
+    section{
+      padding:90px 12%;
+    }
+
+    h2{
+      text-align:center;
+      font-size:2.6rem;
+      margin-bottom:50px;
+      position:relative;
+    }
+
+    h2::after{
+      content:"";
+      width:80px;
+      height:4px;
+      background:#00ffd5;
+      display:block;
+      margin:15px auto 0;
+      border-radius:5px;
+    }
+
+    /* ===== ABOUT ===== */
+    .about{
+      max-width:1000px;
+      margin:auto;
+      background:rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:20px;
+    }
+
+    .about p{
+      font-size:1.1rem;
+      text-align:center;
+    }
+
+    /* ===== SKILLS ===== */
+    .skills-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+      gap:25px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.1);
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      background:rgba(255,255,255,0.18);
+    }
+
+    .card h3{
+      margin-bottom:10px;
+      color:#00ffd5;
+    }
+
+    /* ===== INFO SECTION ===== */
+    .info{
+      max-width:1000px;
+      margin:auto;
+      background:rgba(255,255,255,0.08);
+      padding:40px;
+      border-radius:20px;
+    }
+
+    .info ul{
+      list-style:none;
+    }
+
+    .info li{
+      margin-bottom:12px;
+      font-size:1.05rem;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact{
+      max-width:900px;
+      margin:auto;
+      text-align:center;
+      background:rgba(255,255,255,0.1);
+      padding:45px;
+      border-radius:20px;
+    }
+
+    .contact p{
+      font-size:1.1rem;
+      margin:10px 0;
+    }
+
+    .contact a{
+      color:#00ffd5;
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      text-align:center;
+      padding:25px;
+      background:rgba(0,0,0,0.4);
+      font-size:0.95rem;
+    }
+
+    @media(max-width:768px){
+      header h1{font-size:2.6rem;}
+      section{padding:70px 8%;}
+    }
+  </style></head>
+<body><!-- ===== HERO ===== --><header>
+  <div>
+    <h1>Hello, I'm <span>Ronok Hasan Raj</span></h1>
+    <p>Science Student | Tech Enthusiast | Aspiring Developer</p>
+    <a href="#contact" class="btn">Get in Touch</a>
+  </div>
+</header><!-- ===== ABOUT ===== --><section id="about">
+  <h2>About Me</h2>
+  <div class="about">
+    <p>
+      I am a science background student with a deep interest in technology, programming, and problem solving.
+      I enjoy learning new skills and building digital projects such as Telegram bots and small web applications.
+      My goal is to grow as a developer and create useful and creative solutions for real-world problems.
+    </p>
+  </div>
+</section><!-- ===== SKILLS ===== --><section id="skills">
+  <h2>Skills & Interests</h2>
+  <div class="skills-grid">
+    <div class="card">
+      <h3>Web Development</h3>
+      <p>HTML5, CSS3, Responsive Design</p>
+    </div>
+    <div class="card">
+      <h3>Programming</h3>
+      <p>Python, Logic Building, Automation</p>
+    </div>
+    <div class="card">
+      <h3>Telegram Bots</h3>
+      <p>Bot Development, User Handling, Features</p>
+    </div>
+    <div class="card">
+      <h3>Learning</h3>
+      <p>Always exploring new technologies</p>
+    </div>
+  </div>
+</section><!-- ===== PERSONAL INFO ===== --><section id="info">
+  <h2>Personal Information</h2>
+  <div class="info">
+    <ul>
+      <li><b>Name:</b> Ronok Hasan Raj</li>
+      <li><b>Background:</b> Science Student</li>
+      <li><b>Interests:</b> Programming, Technology, Problem Solving</li>
+      <li><b>Future Goal:</b> Become a Skilled Software Developer</li>
+    </ul>
+  </div>
+</section><!-- ===== CONTACT ===== --><section id="contact">
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <p>Email: <a href="mailto:ronokhasanraj@gmail.com">ronokhasanraj@gmail.com</a></p>
+    <p>Telegram: <a href="https://t.me/ronokkrajj" target="_blank">@ronokkrajj</a></p>
+  </div>
+</section><!-- ===== FOOTER ===== --><footer>
+  <p>© 2026 Ronok Hasan Raj | All Rights Reserved</p>
+</footer></body>
+</html>
